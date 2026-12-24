@@ -123,6 +123,20 @@ class AirportFrameRenderer {
                     { x: 44, y: 492, w: 304, h: 407 },  // 3 (하단 좌 - GRC 3D 러닝 로고 오버레이)
                     { x: 377, y: 564, w: 303, h: 407 }  // 4 (하단 우 - 스태거드)
                 ]
+            },
+            'custom_106_xmas': {
+                name: '6반 크리스마스 네컷 (1-6 Xmas)',
+                maskSrc: 'frames/mask_106_xmas.png',
+                thumbSrc: 'frames/frame_106_xmas.png',
+                origW: 723,
+                origH: 1024,
+                targetCuts: 4,
+                slots: [
+                    { x: 42, y: 74, w: 307, h: 405 },   // 1 (3교시 - 상단 좌)
+                    { x: 375, y: 144, w: 306, h: 406 }, // 2 (4교시 - 상단 우)
+                    { x: 42, y: 501, w: 307, h: 406 },  // 3 (7교시 - 하단 좌)
+                    { x: 375, y: 571, w: 306, h: 406 }  // 4 (1-6 - 하단 우)
+                ]
             }
         };
 
