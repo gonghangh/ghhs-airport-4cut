@@ -137,6 +137,20 @@ class AirportFrameRenderer {
                     { x: 42, y: 501, w: 307, h: 406 },  // 3 (7교시 - 하단 좌)
                     { x: 375, y: 571, w: 306, h: 406 }  // 4 (1-6 - 하단 우)
                 ]
+            },
+            'custom_bisangje_2026': {
+                name: '2026 비상제 네컷 (25대 학생회)',
+                maskSrc: 'frames/mask_bisangje_2026.png',
+                thumbSrc: 'frames/frame_bisangje_2026.png',
+                origW: 724,
+                origH: 1024,
+                targetCuts: 4,
+                slots: [
+                    { x: 43, y: 60, w: 306, h: 409 },   // 1 (상단 좌 - 포키 오버레이)
+                    { x: 375, y: 137, w: 306, h: 409 }, // 2 (상단 우 - 버즈 오버레이)
+                    { x: 43, y: 491, w: 306, h: 408 },  // 3 (하단 좌 - 랏소 오버레이)
+                    { x: 375, y: 574, w: 306, h: 408 }  // 4 (하단 우 - 우디&친구들 오버레이)
+                ]
             }
         };
 
